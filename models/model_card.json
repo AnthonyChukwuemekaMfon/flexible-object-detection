@@ -1,0 +1,42 @@
+{
+  "models": {
+    "everything": {
+      "classes": 1496,
+      "median_ms": 558
+    },
+    "explore": {
+      "classes": 4585,
+      "median_ms": 981
+    },
+    "everyday": {
+      "classes": 80,
+      "median_ms": 81
+    }
+  },
+  "sample_results": {
+    "bus.jpg": {
+      "sneakers": 4,
+      "person": 3,
+      "bus": 1,
+      "fireplug": 1,
+      "glasses": 1,
+      "man": 1
+    },
+    "fruits.jpg": {
+      "bagel": 1,
+      "fishbowl": 1,
+      "flannel": 1,
+      "lime": 1,
+      "orange": 1
+    },
+    "messi5.jpg": {
+      "person": 7,
+      "sneakers": 2,
+      "soccer": 1
+    },
+    "lena.jpg": {
+      "sunhat": 2,
+      "person": 1
+    }
+  }
+}
